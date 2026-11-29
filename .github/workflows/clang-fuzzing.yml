@@ -196,7 +196,6 @@ jobs:
       # ----------------------------------------
       # Prepare fuzzing configuration
       # ----------------------------------------
-
       - name: Prepare fuzzing configuration
         env:
           FUZZ_LANGUAGE: ${{ steps.language.outputs.language }}
@@ -204,6 +203,7 @@ jobs:
         shell: bash
         run: |
           mkdir -p "$CRASH_DIR" "$LOG_DIR"
+          mkdir -p "$HOME/.local/bin"
 
           if [[ "$FUZZ_LANGUAGE" == "c" ]]; then
             SOURCE_DIR="$LLVM_SRC/clang/test/Sema"
@@ -215,9 +215,52 @@ jobs:
             COMPILER="$LLVM_INSTALL/bin/clang++"
           fi
 
+          # ----------------------------------------
+          # Create randomized compiler wrapper
+          # ----------------------------------------
+
+          WRAPPER="$HOME/.local/bin/clang-fuzz-wrapper"
+
+          # Embed the real compiler path safely
+          printf 'REAL_COMPILER=%q\n' "$COMPILER" > "$WRAPPER"
+          printf 'LOG_FILE=%q\n' "$LOG_DIR/compiler-options.log" >> "$WRAPPER"
+
+          cat >> "$WRAPPER" <<'WRAPPER_EOF'
+          #!/usr/bin/env bash
+          set -euo pipefail
+
+          OPTIONS=(
+            --analyze
+            -fexperimental-new-constant-interpreter
+            -ffixed-point
+            -fms-compatibility
+            -fopenacc
+            -fopenmp
+            -g
+            -O3
+            -Wall
+          )
+
+          OPTION="$(printf '%s\n' "${OPTIONS[@]}" | shuf -n 1)"
+
+          # Record the selected option
+          printf '%s\t%s\n' "$OPTION" "$*" >> "$LOG_FILE"
+
+          # Execute the real compiler
+          exec "$REAL_COMPILER" "$@" "$OPTION"
+          WRAPPER_EOF
+
+          # Move shebang to the first line
+          sed -i '1i#!/usr/bin/env bash' "$WRAPPER"
+
+          chmod +x "$WRAPPER"
+
+          COMPILER="$WRAPPER"
+
           echo "Language: $FUZZ_LANGUAGE"
           echo "Source: $SOURCE_DIR"
-          echo "Compiler: $COMPILER"
+          echo "Real compiler: $REAL_COMPILER"
+          echo "Compiler wrapper: $COMPILER"
 
           cat > config.yaml <<EOF
           corpus:
@@ -237,7 +280,6 @@ jobs:
             debug: "--debug"
 
             interesting_stderr: '"(?m)^PLEASE "'
-
             timeout_seconds: 3600
             parallel: 2
 
@@ -260,7 +302,6 @@ jobs:
       # ----------------------------------------
       # Run fuzzing
       # ----------------------------------------
-
       - name: Run tree-crasher
         timeout-minutes: 70
         working-directory: fuzzing/tree-crasher
@@ -272,13 +313,11 @@ jobs:
         run: |
           echo "Starting tree-crasher"
           echo "Language: ${{ steps.language.outputs.language }}"
-
           python3 fuzz.py
 
       # ----------------------------------------
       # Collect metadata
       # ----------------------------------------
-
       - name: Collect fuzzing metadata
         if: always()
         env:
@@ -289,7 +328,6 @@ jobs:
 
           {
             echo "Language: $FUZZ_LANGUAGE"
-
             echo
             echo "LLVM revision:"
             git -C "$LLVM_SRC" rev-parse HEAD 2>/dev/null || true
@@ -305,6 +343,10 @@ jobs:
             echo
             echo "GitHub run ID: $GITHUB_RUN_ID"
             echo "GitHub commit: $GITHUB_SHA"
+
+            echo
+            echo "Randomized compiler options:"
+            cat "$LOG_DIR/compiler-options.log" 2>/dev/null || true
           } > "$LOG_DIR/metadata.txt"
 
           echo "Crash diagnostics:"
@@ -317,7 +359,6 @@ jobs:
       # ----------------------------------------
       # Upload artifacts
       # ----------------------------------------
-
       - name: Upload fuzzing artifacts
         if: always()
         uses: actions/upload-artifact@v4
@@ -330,4 +371,3 @@ jobs:
             fuzzing/tree-crasher/config.yaml
           if-no-files-found: ignore
           retention-days: 30
-
