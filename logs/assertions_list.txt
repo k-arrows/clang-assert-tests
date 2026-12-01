@@ -382,6 +382,7 @@ Assertion `vecType->isBuiltinType() || vecType->isDependentType() || (vecType->i
 Assertion `detail::isPresent(Val) && "dyn_cast on a non-existent value"' failed.
 Assertion `(isUnevaluated() || getCharByteWidth() == 1) && "This function is used in places that assume strings use char"' failed.
 Assertion `DD && "queried property of class with no definition"' failed.
+Assertion `IsUnsigned == RHS.IsUnsigned && "Signedness mismatch!"' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
