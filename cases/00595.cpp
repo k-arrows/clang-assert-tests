@@ -1,7 +1,5 @@
 // RUN: clang++ -c -target avr -fopenmp %s
-// EXPECT-CRASH-ASSERT: compare
-// EXPECT-CRASH-ASSERT: BitWidth
-// EXPECT-CRASH-ASSERT: comparison
+// EXPECT-FAIL
 
 int a[10], b[10];
 

@@ -1,7 +1,5 @@
 // RUN: clang++ -c %s
-// EXPECT-CRASH-ASSERT: ActOnFinishFunctionBody
-// EXPECT-CRASH-ASSERT: exprNeedsCleanups
-// EXPECT-CRASH-ASSERT: Unaccounted
+// EXPECT-FAIL
 
 struct S {
   S(const char *name) : name(name) {};

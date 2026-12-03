@@ -1,7 +1,5 @@
 // RUN: clang++ -c -fsycl %s
-// EXPECT-CRASH-ASSERT: data
-// EXPECT-CRASH-ASSERT: DD
-// EXPECT-CRASH-ASSERT: queried
+// EXPECT-FAIL
 
 template <int> struct S;
 

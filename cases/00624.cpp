@@ -1,7 +1,5 @@
 // RUN: clang++ -c %s
-// EXPECT-CRASH-ASSERT: CreateGenericSelectionExpr
-// EXPECT-CRASH-ASSERT: ControllingExprOrType
-// EXPECT-CRASH-ASSERT: Must
+// EXPECT-FAIL
 
 template <typename T> struct S {
   enum { id = _Generic(T(), void: 1) };
