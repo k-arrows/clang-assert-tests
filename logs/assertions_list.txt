@@ -224,7 +224,6 @@ Assertion `!IsGlobalVar && "Only declare mapper handles TU-scope iterators."' fa
 Assertion `D.getIdentifier() == nullptr && "Type name should have no identifier!"' failed.
 Assertion `FromType->isRecordType()' failed.
 Assertion `isDependentContext()' failed.
-Assertion `!Cleanup.exprNeedsCleanups() && "Unaccounted cleanups in function"' failed.
 Assertion `!HasRefTypeParam || isa<Loc>(*DV)' failed.
 Assertion `(TSK == TSK_ExplicitInstantiationDefinition || TSK == TSK_ExplicitInstantiationDeclaration || (TSK == TSK_ImplicitInstantiation && Instantiation->isLocalClass())) && "Unexpected template specialization kind!"' failed.
 Assertion `!A->getDeducedType().isNull() && "cannot request the size of an undeduced or dependent auto type"' failed.
@@ -333,7 +332,6 @@ Assertion `isRepresentableByInt64() && "Too many bits for int64_t"' failed.
 Assertion `getLangOpts().OpenMPIsTargetDevice && "OpenMP AMDGPU/NVPTX/SPIRV is only prepared to deal with device code."' failed.
 Assertion `typeSize > 0 && "type size for vector must be greater than 0 bits"' failed.
 Assertion `SecondVec->isVectorType() && "SecondVec should be a vector type"' failed.
-Assertion `BitWidth == RHS.BitWidth && "Bit widths must be same for comparison"' failed.
 Assertion `CastInst::castIsValid(Instruction::BitCast, C, DestTy) && "Invalid constantexpr bitcast!"' failed.
 Assertion `!ty->isIncompleteType()' failed.
 Assertion `(T->hasUnsignedIntegerRepresentation() || T->isUnsignedFixedPointType()) && "Unexpected signed integer or fixed point type"' failed.
@@ -356,7 +354,6 @@ Assertion `(!T->isPlaceholderType() || T->isSpecificPlaceholderType(BuiltinType:
 Assertion `isa<UsingDecl>(Cand.getDecl()) && "illegal Kind of operator = Decl"' failed.
 Assertion `(!ExpectPackInType || Pattern->containsUnexpandedParameterPack()) && "Pack expansions must expand one or more parameter packs"' failed.
 Assertion `TSK != TSK_ExplicitInstantiationDefinition && TSK != TSK_ImplicitInstantiation && "Instantiations don't have key functions"' failed.
-Assertion `ControllingExprOrType && "Must have either a controlling expression or a controlling type"' failed.
 Assertion `isStruct() && "Invalid accessor"' failed.
 Assertion `LCAssign->getOpcode() == BO_Assign && "init part must be a loop variable assignment"' failed.
 Assertion `isSingleDecl() && "Isn't a single decl"' failed.
@@ -369,16 +366,12 @@ Assertion `!R.isInvalid() && "operation was asserted to never fail!"' failed.
 Assertion `Proto && "Functions without a prototype cannot be overloaded"' failed.
 Assertion `getSubExpr()->getType()->isPointerType()' failed.
 Assertion `hasAggregateEvaluationKind(E->getType()) && "Invalid argument!"' failed.
-Assertion `llvm::isUIntN(BitWidth, val) && "Value is not an N-bit unsigned value"' failed.
 Assertion `FromType->isRecordType()' failed.
-Assertion `DD && "queried property of class with no definition"' failed.
 Assertion `isa<To>(Val) && "cast<Ty>() argument of incompatible type!"' failed.
-Assertion `Index < Length && "Invalid index!"' failed.
 Assertion `FD->isDefaulted() && !FD->isDeleted() && !FD->doesThisDeclarationHaveABody()' failed.
 Assertion `getActiveBits() <= 64 && "Too many bits for uint64_t"' failed.
 Assertion `FirstCoroutineStmtLoc.isValid() && "no coroutine statement available"' failed.
 Assertion `!isTokenSpecial() && "Should consume special tokens with Consume*Token"' failed.
-Assertion `vecType->isBuiltinType() || vecType->isDependentType() || (vecType->isBitIntType() && llvm::isPowerOf2_32(vecType->castAs<BitIntType>()->getNumBits()))' failed.
 Assertion `detail::isPresent(Val) && "dyn_cast on a non-existent value"' failed.
 Assertion `(isUnevaluated() || getCharByteWidth() == 1) && "This function is used in places that assume strings use char"' failed.
 Assertion `DD && "queried property of class with no definition"' failed.
@@ -419,7 +412,6 @@ Assertion `BS.Base <= BS.Pointee->getSize()' failed.
 Assertion `LHSType->isVectorType()' failed.
 Assertion `isa<To>(Val) && "cast<Ty>() argument of incompatible type!"' failed.
 Assertion `BS.Pointee' failed.
-Assertion `FullBitWidth.isFullByte()' failed.
 Assertion `isBlockPointer()' failed.
 Assertion `Desc' failed.
 Assertion `B.isBlockPointer()' failed.
