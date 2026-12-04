@@ -378,6 +378,7 @@ Assertion `DD && "queried property of class with no definition"' failed.
 Assertion `IsUnsigned == RHS.IsUnsigned && "Signedness mismatch!"' failed.
 Assertion `SuspendType->isVoidPointerType()' failed.
 Assertion `Result.isAbsent() && "local created multiple times"' failed.
+Assertion `!isa<TagDecl>(this) || !cast<TagDecl>(this)->isCompleteDefinition()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
