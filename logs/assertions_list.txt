@@ -423,3 +423,4 @@ Assertion `Offset >= sizeof(InlineDescriptor)' failed.
 Assertion `!isUnknownSizeArray() && "Array of unknown size"' failed.
 Assertion `!isNull() && "Cannot retrieve a NULL type pointer"' failed.
 Assertion `BS.Pointee' failed.
+Assertion `Offset != PastEndMark' failed.
