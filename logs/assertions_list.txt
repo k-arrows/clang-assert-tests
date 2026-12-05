@@ -380,6 +380,7 @@ Assertion `SuspendType->isVoidPointerType()' failed.
 Assertion `Result.isAbsent() && "local created multiple times"' failed.
 Assertion `!isa<TagDecl>(this) || !cast<TagDecl>(this)->isCompleteDefinition()' failed.
 Assertion `Id && "templated class must have an identifier"' failed.
+Assertion `isa<To>(Val) && "cast<Ty>() argument of incompatible type!"' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
