@@ -382,6 +382,7 @@ Assertion `!isa<TagDecl>(this) || !cast<TagDecl>(this)->isCompleteDefinition()' 
 Assertion `Id && "templated class must have an identifier"' failed.
 Assertion `isa<To>(Val) && "cast<Ty>() argument of incompatible type!"' failed.
 Assertion `isa<To>(Val) && "cast<Ty>() argument of incompatible type!"' failed.
+Assertion `Val && "isa<> used on a null pointer"' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
