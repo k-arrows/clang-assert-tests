@@ -417,3 +417,4 @@ Assertion `isBlockPointer()' failed.
 Assertion `Desc' failed.
 Assertion `B.isBlockPointer()' failed.
 Assertion `llvm::isUIntN(BitWidth, val) && "Value is not an N-bit unsigned value"' failed.
+Assertion `!isNull() && "Cannot retrieve a NULL type pointer"' failed.
