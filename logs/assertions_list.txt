@@ -28,7 +28,6 @@ Assertion `(getExceptionSpecType() == EST_DependentNoexcept) == epi.ExceptionSpe
 Assertion `!D->isInvalidDecl() && "Cannot get layout of invalid decl!"' failed.
 Assertion `E->getType()->isSpecificBuiltinType(BuiltinType::Overload)' failed.
 Assertion `Pointer->getType()->isAnyPointerType()' failed.
-Assertion `(isUnevaluated() || getCharByteWidth() == 1) && "This function is used in places that assume strings use char"' failed.
 Assertion `T->isFunctionType() && "GetTypeForDeclarator made a non-function block signature"' failed.
 Assertion `(Fn->containsErrors() || llvm::any_of(ArgExprs, [](clang::Expr *E) { return E->containsErrors(); })) && "should only occur in error-recovery path."' failed.
 Assertion `!Info.isIncomplete() && "Access to an object of an incomplete type!"' failed.
@@ -106,7 +105,6 @@ Assertion `Unqualified ? hasSameUnqualifiedType(X, Y) : hasSameType(X, Y)' faile
 Assertion `F.isPresplitCoroutine() && "The frontend uses Switch-Resumed ABI should emit " "\"presplitcoroutine\" attribute for the coroutine."' failed.
 Assertion `ModuleScopes.size() <= 1 && "expected to be at global module scope"' failed.
 Assertion `isa<To>(Val) && "cast<Ty>() argument of incompatible type!"' failed.
-Assertion `!isResultDependent() && "Generic selection is result-dependent but getResultIndex called!"' failed.
 Assertion `ParamD && "no parameter found for invalid explicit arguments"' failed.
 Assertion `!Invalid' failed.
 Assertion `isa<To>(Val) && "cast<Ty>() argument of incompatible type!"' failed.
@@ -279,7 +277,6 @@ Assertion `!FuncParam.isNull() && "substituting template parameter for 'auto' fa
 Assertion `(!needsOverloadResolutionForMoveConstructor() || (data().DeclaredSpecialMembers & SMF_MoveConstructor)) && "this property has not yet been computed by Sema"' failed.
 Assertion `ESD->getInstantiations() && "not expanded?"' failed.
 Assertion `Loc >= AsmStart && "Expected Loc to be at or after Start!"' failed.
-Assertion `!isa<TagDecl>(this)' failed.
 Assertion `Chunk.Kind == DeclaratorChunk::MemberPointer' failed.
 Assertion `isa<To>(Val) && "cast<Ty>() argument of incompatible type!"' failed.
 Assertion `Owner && "definition of hidden declaration is not in a module"' failed.
@@ -299,9 +296,7 @@ Assertion `(SemaRef.CurContext->isDependentContext() || B.builtAll()) && "loop e
 Assertion `Init < getNumInits() && "Initializer access out of range!"' failed.
 Assertion `!Unexpanded.empty() && "Unable to find unexpanded parameter packs"' failed.
 Assertion `!MayBePseudoDestructor && "unexpected annot_cxxscope"' failed.
-Assertion `NextVal != ArgumentEnd && "Value for integer select modifier was" " larger than the number of options in the diagnostic string!"' failed.
 Assertion `isFromASTFile() && "Not from AST file?"' failed.
-Assertion `LSI != E && "Should be in a lambda scope info"' failed.
 Assertion `llvm::isUIntN(BitWidth, val) && "Value is not an N-bit unsigned value"' failed.
 Assertion `(isGenericMethod || Ty->isVariablyModifiedType() || ParamTy->isObjCRetainableType() || getContext().getCanonicalType(ParamTy).getTypePtr() == getContext().getCanonicalType(ArgTy).getTypePtr()) && "type mismatch in call argument!"' failed.
 Assertion `SM == CXXSpecialMemberKind::DefaultConstructor && "lookup for a constructor or assignment operator was empty"' failed.
@@ -367,7 +362,6 @@ Assertion `Proto && "Functions without a prototype cannot be overloaded"' failed
 Assertion `getSubExpr()->getType()->isPointerType()' failed.
 Assertion `hasAggregateEvaluationKind(E->getType()) && "Invalid argument!"' failed.
 Assertion `FromType->isRecordType()' failed.
-Assertion `isa<To>(Val) && "cast<Ty>() argument of incompatible type!"' failed.
 Assertion `FD->isDefaulted() && !FD->isDeleted() && !FD->doesThisDeclarationHaveABody()' failed.
 Assertion `getActiveBits() <= 64 && "Too many bits for uint64_t"' failed.
 Assertion `FirstCoroutineStmtLoc.isValid() && "no coroutine statement available"' failed.
@@ -410,7 +404,6 @@ Assertion `SrcDesc->getPrimType() == DestDesc->getPrimType()' failed.
 Assertion `BaseDecl' failed.
 Assertion `Stk.empty()' failed.
 Assertion `Ptr && "Offset too large"' failed.
-Assertion `S.Current->getFrameOffset() == S.Stk.size() && "Invalid frame"' failed.
 Assertion `isDereferencable()' failed.
 Assertion `Offset + sizeof(T) <= BS.Pointee->getSize()' failed.
 Assertion `!ElemSize.isZero()' failed.
@@ -424,8 +417,3 @@ Assertion `isBlockPointer()' failed.
 Assertion `Desc' failed.
 Assertion `B.isBlockPointer()' failed.
 Assertion `llvm::isUIntN(BitWidth, val) && "Value is not an N-bit unsigned value"' failed.
-Assertion `Offset >= sizeof(InlineDescriptor)' failed.
-Assertion `!isUnknownSizeArray() && "Array of unknown size"' failed.
-Assertion `!isNull() && "Cannot retrieve a NULL type pointer"' failed.
-Assertion `BS.Pointee' failed.
-Assertion `Offset != PastEndMark' failed.
