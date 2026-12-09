@@ -1,7 +1,5 @@
 // RUN: clang++ -c -std=c++26 -fexperimental-new-constant-interpreter %s
-// EXPECT-CRASH-ASSERT: getCommonPtr
-// EXPECT-CRASH-ASSERT: isNull
-// EXPECT-CRASH-ASSERT: Cannot
+// EXPECT-FAIL
 
 struct A {
   constexpr A() { ; }

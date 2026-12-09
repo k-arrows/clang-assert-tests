@@ -1,6 +1,5 @@
 // RUN: clang++ -c -fexperimental-new-constant-interpreter %s
-// EXPECT-CRASH-ASSERT: isTemporary
-// EXPECT-CRASH-ASSERT: BS.Pointee
+// EXPECT-FAIL
 
 typedef decltype(sizeof(char)) size_t;
 

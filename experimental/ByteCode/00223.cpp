@@ -1,6 +1,5 @@
 // RUN: clang++ -c -fexperimental-new-constant-interpreter %s
-// EXPECT-CRASH-ASSERT: getDescriptor
-// EXPECT-CRASH-ASSERT: InlineDescriptor
+// EXPECT-FAIL
 
 template <bool B> struct RB {
   constexpr RB(const char *in) {
