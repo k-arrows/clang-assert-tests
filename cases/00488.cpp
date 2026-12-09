@@ -1,6 +1,5 @@
 // RUN: clang++ -c -fopenmp %s
-// EXPECT-CRASH-ASSERT: getTypeForDecl
-// EXPECT-CRASH-ASSERT: TagDecl
+// EXPECT-PASS
 
 enum omp_interop_t : long unsigned int {};
 

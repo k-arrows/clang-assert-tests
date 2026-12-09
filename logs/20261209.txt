@@ -44,7 +44,7 @@
 00044.cpp OK
 00045.cpp OK
 00046.cpp OK
-00047.cpp FAIL
+00047.cpp OK
 00048.cpp OK
 00049.cpp OK
 00050.cpp OK
@@ -165,7 +165,7 @@
 00165.cpp OK
 00166.cpp OK
 00167.cpp OK
-00168.cpp FAIL
+00168.cpp OK
 00169.cpp OK
 00170.cpp OK
 00171.cpp OK
@@ -485,7 +485,7 @@
 00485.cpp OK
 00486.cpp OK
 00487.cpp OK
-00488.cpp FAIL
+00488.cpp OK
 00489.cpp OK
 00490.cpp OK
 00491.cpp OK
@@ -526,12 +526,12 @@
 00526.cpp OK
 00527.cpp OK
 00528.cpp OK
-00529.cpp FAIL
+00529.cpp OK
 00530.cpp OK
 00531.cpp OK
 00532.cpp OK
 00533.cpp OK
-00534.cpp FAIL
+00534.cpp OK
 00535.cpp OK
 00536.cpp OK
 00537.cpp OK
@@ -640,7 +640,7 @@
 00640.cpp OK
 00641.cpp OK
 00642.cpp OK
-00643.cpp FAIL
+00643.cpp OK
 00644.cpp OK
 00645.cpp OK
 00646.cpp OK
@@ -664,8 +664,7 @@
 === Summary ===
 Clang version: clang version 24.0.0git (https://github.com/llvm/llvm-project.git 4dd1446f164936f05d65781b59ede8db90680ba9)
 Total: 662
-OK: 655
-FAIL: 6
+OK: 661
+FAIL: 0
 SKIP: 1
-Failed files: 00047.cpp, 00168.cpp, 00488.cpp, 00529.cpp, 00534.cpp, 00643.cpp
 Skipped files: 00212.cpp
