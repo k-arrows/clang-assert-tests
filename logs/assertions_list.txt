@@ -383,6 +383,7 @@ Assertion `Val && "isa<> used on a null pointer"' failed.
 Assertion `TE->getAPValue().isInt() && "APValue type not supported"' failed.
 Assertion `DD && "queried property of class with no definition"' failed.
 Assertion `!isNull() && "Cannot retrieve a NULL type pointer"' failed.
+Assertion `capture_size() == Class->capture_size() && "Wrong number of captures"' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
