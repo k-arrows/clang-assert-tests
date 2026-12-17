@@ -1,7 +1,5 @@
 // RUN: clang++ -c -fexperimental-new-constant-interpreter %s
-// EXPECT-CRASH-ASSERT: Pointer
-// EXPECT-CRASH-ASSERT: alignof
-// EXPECT-CRASH-ASSERT: wrong
+// EXPECT-CRASH-NOASSERT
 
 struct S {};
 struct U : S {
