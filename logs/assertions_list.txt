@@ -48,7 +48,7 @@ Assertion `ArgIdx < Args.size() && "ArgIdx outside bounds"' failed.
 Assertion `(CXX11Attrs.empty() || Res.isInvalid() || Res.isUsable()) && "attributes on empty statement"' failed.
 Assertion `NewArgs.empty() && "no parens or braces but have direct init with arguments?"' failed.
 Assertion `RD->isUnion() && "RecordType is expected to be a union."' failed.
-Assertion `IsReinject && "new tokens in the middle of cached stream"' failed.
+Assertion `Mode == TokenStreamMode::Reinject && "new tokens in the middle of cached stream"' failed.
 Assertion `!isValueDependent() && "Expression evaluator can't be called on a dependent expression."' failed.
 Assertion `(t.isNull() || !t->isReferenceType()) && "Expressions can't have reference type"' failed.
 Assertion `getSema().Context.hasSameType(ThisT, T) && "mismatched resolved types in using pack expansion"' failed.
@@ -62,7 +62,6 @@ Assertion `(NoexceptExpr->isTypeDependent() || NoexceptExpr->getType()->getCanon
 Assertion `CurVal.getAlignMode() == AlignPackInfo::Native && "Empty pack stack can only be at Native alignment mode."' failed.
 Assertion `(ElemType->isRecordType() || ElemType->isVectorType() || ElemType->isOpenCLSpecificType() || ElemType->isMFloat8Type()) && "Unexpected type"' failed.
 Assertion `(FD == nullptr || getInitializedFieldInUnion() == nullptr || getInitializedFieldInUnion() == FD) && "Only one field of a union may be initialized at a time!"' failed.
-Assertion `detail::isPresent(Val) && "dyn_cast on a non-existent value"' failed.
 Assertion `SL->isOrdinary()' failed.
 Assertion `Func && "No function?"' failed.
 Assertion `ResultKind == LookupResultKind::NotFound || ResultKind == LookupResultKind::NotFoundInCurrentInstantiation' failed.
@@ -83,7 +82,6 @@ Assertion `!(mask & ~CVRMask & ~UMask) && "bitmask contains non-CVRU bits"' fail
 Assertion `isFunctionDeclarator() && "Not a function declarator!"' failed.
 Assertion `QualifierLoc.getNestedNameSpecifier() == getTypePtr()->getTemplateName().getQualifier()' failed.
 Assertion `hasInClassInitializer() && !getInClassInitializer()' failed.
-Assertion `llvm::isPowerOf2_64(Value) && "Alignment is not a power of 2"' failed.
 Assertion `!DT.isNull() && "Undeduced types shouldn't reach here."' failed.
 Assertion `ModifierLen == 0 && "unknown modifier for string"' failed.
 Assertion `Kind != -1 && "couldn't find reason why type is not structural"' failed.
@@ -161,7 +159,6 @@ Assertion `AddressOfExpr->getType() == Context.OverloadTy' failed.
 Assertion `0 && "Invalid SLocOffset or bad function choice"' failed.
 Assertion `false && "Unexpected unary operator!"' failed.
 Assertion `IsExpectedEntity(FD1) && FD2 && IsExpectedEntity(FD2) && "use non-instantiated function declaration for constraints partial " "ordering"' failed.
-Assertion `!Current->LocalDecls.contains(D) && "Instantiated local in inner and outer scopes"' failed.
 Assertion `Kind.getKind() == InitializationKind::IK_Copy || Kind.isExplicitCast() || Kind.getKind() == InitializationKind::IK_DirectList' failed.
 Assertion `!LHS.get()->hasPlaceholderType() && !RHS.get()->hasPlaceholderType() && "placeholders should have been weeded out by now"' failed.
 Assertion `From->getType()->isIntegerType()' failed.
@@ -252,7 +249,6 @@ Assertion `Path->Access <= UnprivilegedAccess && "access along best path worse t
 Assertion `isFriend && "dependent specialization info on " "non-member non-friend function?"' failed.
 Assertion `getDepthAndIndex(NewParam).first == 0 && "Unexpected template parameter depth"' failed.
 Assertion `DelayedEquivalentExceptionSpecChecks.empty()' failed.
-Assertion `Depth >= 0 && "Depth must be non-negative"' failed.
 Assertion `MSInfo && "No member specialization information?"' failed.
 Assertion `(FD && FD->getInClassInitStyle() != ICIS_NoInit) && "must set init style when field is created"' failed.
 Assertion `!T1->isNullPtrType() && !T2->isNullPtrType() && "nullptr_t should be a null pointer constant"' failed.
@@ -331,7 +327,6 @@ Assertion `CastInst::castIsValid(Instruction::BitCast, C, DestTy) && "Invalid co
 Assertion `!ty->isIncompleteType()' failed.
 Assertion `(T->hasUnsignedIntegerRepresentation() || T->isUnsignedFixedPointType()) && "Unexpected signed integer or fixed point type"' failed.
 Assertion `RegParmMax < 7 && "RegParmMax value is larger than AST can handle"' failed.
-Assertion `LifetimeExtendedCleanupStack.empty() && "mismatched push/pop of cleanups in EHStack!"' failed.
 Assertion `Tok.isNot(tok::kw_decltype) && Tok.isNot(tok::kw___super)' failed.
 Assertion `(T->hasIntegerRepresentation() || T->isEnumeralType() || T->isFixedPointType()) && "Unexpected type"' failed.
 Assertion `!isAnnotation() && "getIdentifierInfo() on an annotation token!"' failed.
@@ -366,7 +361,6 @@ Assertion `FD->isDefaulted() && !FD->isDeleted() && !FD->doesThisDeclarationHave
 Assertion `getActiveBits() <= 64 && "Too many bits for uint64_t"' failed.
 Assertion `FirstCoroutineStmtLoc.isValid() && "no coroutine statement available"' failed.
 Assertion `!isTokenSpecial() && "Should consume special tokens with Consume*Token"' failed.
-Assertion `detail::isPresent(Val) && "dyn_cast on a non-existent value"' failed.
 Assertion `(isUnevaluated() || getCharByteWidth() == 1) && "This function is used in places that assume strings use char"' failed.
 Assertion `DD && "queried property of class with no definition"' failed.
 Assertion `IsUnsigned == RHS.IsUnsigned && "Signedness mismatch!"' failed.
@@ -375,12 +369,9 @@ Assertion `Result.isAbsent() && "local created multiple times"' failed.
 Assertion `!isa<TagDecl>(this) || !cast<TagDecl>(this)->isCompleteDefinition()' failed.
 Assertion `Id && "templated class must have an identifier"' failed.
 Assertion `isa<To>(Val) && "cast<Ty>() argument of incompatible type!"' failed.
-Assertion `isa<To>(Val) && "cast<Ty>() argument of incompatible type!"' failed.
-Assertion `Val && "isa<> used on a null pointer"' failed.
 Assertion `CurSize <= TotalSize && "Union size mismatch!"' failed.
 Assertion `NextVal != ArgumentEnd && "Value for integer select modifier was" " larger than the number of options in the diagnostic string!"' failed.
 Assertion `Val && "isa<> used on a null pointer"' failed.
-Assertion `TE->getAPValue().isInt() && "APValue type not supported"' failed.
 Assertion `DD && "queried property of class with no definition"' failed.
 Assertion `!isNull() && "Cannot retrieve a NULL type pointer"' failed.
 Assertion `capture_size() == Class->capture_size() && "Wrong number of captures"' failed.
@@ -396,7 +387,6 @@ Assertion `Result && "Could not evaluate expression"' failed.
 Assertion `!ItemTypes.empty()' failed.
 Assertion `SrcDesc->ElemRecord == DestDesc->ElemRecord' failed.
 Assertion `ArgSize >= F->getWrittenArgSize()' failed.
-Assertion `Base % alignof(void *) == 0 && "wrong base"' failed.
 Assertion `isNumber()' failed.
 Assertion `HasRVO == Func->hasRVO()' failed.
 Assertion `&getSemantics() == &RHS.getSemantics() && "Should only compare APFloats with the same semantics"' failed.
@@ -422,7 +412,6 @@ Assertion `BS.Pointee' failed.
 Assertion `isBlockPointer()' failed.
 Assertion `Desc' failed.
 Assertion `B.isBlockPointer()' failed.
-Assertion `llvm::isUIntN(BitWidth, val) && "Value is not an N-bit unsigned value"' failed.
 Assertion `!isNull() && "Cannot retrieve a NULL type pointer"' failed.
 Assertion `Path != NewPath' failed.
 Assertion `Ptr.isLive()' failed.
