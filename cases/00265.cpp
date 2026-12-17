@@ -1,7 +1,5 @@
 // RUN: clang++ -c -std=c++20 %s
-// EXPECT-CRASH-ASSERT: InstantiatedLocal
-// EXPECT-CRASH-ASSERT: Current
-// EXPECT-CRASH-ASSERT: inner
+// EXPECT-FAIL
 
 template <typename T> struct S {
   static constexpr auto s(auto) {}

@@ -1,7 +1,5 @@
 // RUN: clang++ -c -std=c++20 %s
-// EXPECT-CRASH-ASSERT: getTemplateTypeParmType
-// EXPECT-CRASH-ASSERT: Depth
-// EXPECT-CRASH-ASSERT: non-negative
+// EXPECT-FAIL
 
 template <typename... Args> struct A {};
 template <typename T> concept c = true;

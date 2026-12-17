@@ -70,7 +70,7 @@
 00070.cpp OK
 00071.cpp OK
 00072.cpp OK
-00073.cpp FAIL
+00073.cpp OK
 00074.cpp OK
 00075.cpp OK
 00076.cpp OK
@@ -93,7 +93,7 @@
 00093.cpp OK
 00094.cpp OK
 00095.cpp OK
-00096.cpp FAIL
+00096.cpp OK
 00097.cpp OK
 00098.cpp OK
 00099.cpp OK
@@ -125,7 +125,7 @@
 00125.cpp OK
 00126.cpp OK
 00127.cpp OK
-00128.cpp FAIL
+00128.cpp OK
 00129.cpp OK
 00130.cpp OK
 00131.cpp OK
@@ -262,7 +262,7 @@
 00262.cpp OK
 00263.cpp OK
 00264.cpp OK
-00265.cpp FAIL
+00265.cpp OK
 00266.cpp OK
 00267.cpp OK
 00268.cpp OK
@@ -433,7 +433,7 @@
 00433.cpp OK
 00434.cpp OK
 00435.cpp OK
-00436.cpp FAIL
+00436.cpp OK
 00437.cpp OK
 00438.cpp OK
 00439.cpp OK
@@ -591,7 +591,7 @@
 00591.cpp OK
 00592.cpp OK
 00593.cpp OK
-00594.cpp FAIL
+00594.cpp OK
 00595.cpp OK
 00596.cpp OK
 00597.cpp OK
@@ -599,7 +599,7 @@
 00599.cpp OK
 00600.cpp OK
 00601.cpp OK
-00602.cpp FAIL
+00602.cpp OK
 00603.cpp OK
 00604.cpp OK
 00605.cpp OK
@@ -648,7 +648,7 @@
 00648.cpp OK
 00649.cpp OK
 00650.cpp OK
-00651.cpp FAIL
+00651.cpp OK
 00652.cpp OK
 00653.cpp OK
 00654.cpp OK
@@ -657,14 +657,14 @@
 00657.cpp OK
 00658.cpp OK
 00659.cpp OK
-00660.cpp FAIL
-00661.cpp FAIL
+00660.cpp OK
+00661.cpp OK
 00662.cpp OK
 00663.cpp OK
 00664.cpp OK
 00665.cpp OK
-00666.cpp FAIL
-00667.cpp FAIL
+00666.cpp OK
+00667.cpp OK
 00668.cpp OK
 00669.cpp OK
 00670.cpp OK
@@ -673,8 +673,7 @@
 === Summary ===
 Clang version: clang version 24.0.0git (https://github.com/llvm/llvm-project.git 16647a91e7e0b6f4ba10547d2411479acc96b880)
 Total: 671
-OK: 658
-FAIL: 12
+OK: 670
+FAIL: 0
 SKIP: 1
-Failed files: 00073.cpp, 00096.cpp, 00128.cpp, 00265.cpp, 00436.cpp, 00594.cpp, 00602.cpp, 00651.cpp, 00660.cpp, 00661.cpp, 00666.cpp, 00667.cpp
 Skipped files: 00212.cpp

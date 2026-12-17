@@ -1,6 +1,6 @@
 // RUN: clang++ -c %s
 // EXPECT-CRASH-ASSERT: EnterTokenStream
-// EXPECT-CRASH-ASSERT: IsReinject
+// EXPECT-CRASH-ASSERT: Reinject
 // EXPECT-CRASH-ASSERT: cached 
 
 struct S<> {

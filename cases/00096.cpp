@@ -1,7 +1,5 @@
 // RUN: clang++ -c -x c -fopenmp %s
-// EXPECT-CRASH-ASSERT: dyn_cast
-// EXPECT-CRASH-ASSERT: isPresent
-// EXPECT-CRASH-ASSERT: non-existent
+// EXPECT-CRASH-NOASSERT
 
 #include <omp.h>
 

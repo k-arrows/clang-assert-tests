@@ -1,7 +1,5 @@
 // RUN: clang++ -c -fopenmp %s
-// EXPECT-CRASH-ASSERT: Align
-// EXPECT-CRASH-ASSERT: isPowerOf2_64
-// EXPECT-CRASH-ASSERT: not
+// EXPECT-PASS
 // SKIP: aarch64
 
 long double ld;

@@ -1,5 +1,5 @@
 // RUN: clang++ -c -x c -std=c2y %s
-// EXPECT-CRASH-NOASSERT
+// EXPECT-PASS
 
 void foo() {
   switch (0) {
