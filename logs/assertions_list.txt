@@ -379,6 +379,7 @@ Assertion `(i >= FTy->getNumParams() || FTy->getParamType(i) == Args[i]->getType
 Assertion `llvm::isUInt<16>(Offset) && "bit-field offset does not fit in CGBitFieldInfo::Offset"' failed.
 Assertion `D->getLexicalDeclContext() == this && "Decl inserted into wrong lexical context"' failed.
 Assertion `(FirstElemToReplace == LastElemToReplace || AllowOverwrite) && "unexpectedly overwriting field"' failed.
+Assertion `(!getLangOpts().CPlusPlusModules || SeenGMF == (bool)this->TheGlobalModuleFragment) && "mismatched global module state"' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
