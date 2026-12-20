@@ -424,3 +424,4 @@ Assertion `!isNull() && "Cannot retrieve a NULL type pointer"' failed.
 Assertion `Path != NewPath' failed.
 Assertion `Ptr.isLive()' failed.
 Assertion `Base % alignof(void *) == 0 && "wrong base"' failed.
+Assertion `!isArrayRoot()' failed.
