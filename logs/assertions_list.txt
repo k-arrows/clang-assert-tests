@@ -381,6 +381,7 @@ Assertion `D->getLexicalDeclContext() == this && "Decl inserted into wrong lexic
 Assertion `(FirstElemToReplace == LastElemToReplace || AllowOverwrite) && "unexpectedly overwriting field"' failed.
 Assertion `(!getLangOpts().CPlusPlusModules || SeenGMF == (bool)this->TheGlobalModuleFragment) && "mismatched global module state"' failed.
 Assertion `(ND->isUsed(false) || !isa<VarDecl>(ND) || E->isNonOdrUse() || !E->getLocation().isValid()) && "Should not use decl without marking it used!"' failed.
+Assertion `makeInsertToken(hashKey(Info::getKey(*N))) == Token && "N does not key as the lookup that produced Token did"' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
