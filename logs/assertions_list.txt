@@ -384,6 +384,7 @@ Assertion `(ND->isUsed(false) || !isa<VarDecl>(ND) || E->isNonOdrUse() || !E->ge
 Assertion `makeInsertToken(hashKey(Info::getKey(*N))) == Token && "N does not key as the lookup that produced Token did"' failed.
 Assertion `isValid() && "pointer isn't valid"' failed.
 Assertion `!Current->LocalDecls.contains(D) && "Instantiated local in inner and outer scopes"' failed.
+Assertion `isa<CXXConversionDecl>(Meth) && "expected conversion"' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
