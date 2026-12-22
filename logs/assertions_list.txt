@@ -385,6 +385,7 @@ Assertion `makeInsertToken(hashKey(Info::getKey(*N))) == Token && "N does not ke
 Assertion `isValid() && "pointer isn't valid"' failed.
 Assertion `!Current->LocalDecls.contains(D) && "Instantiated local in inner and outer scopes"' failed.
 Assertion `isa<CXXConversionDecl>(Meth) && "expected conversion"' failed.
+Assertion `isa<To>(Val) && "cast<Ty>() argument of incompatible type!"' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
