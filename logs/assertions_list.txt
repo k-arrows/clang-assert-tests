@@ -431,3 +431,4 @@ Assertion `Ptr.isLive()' failed.
 Assertion `Base % alignof(void *) == 0 && "wrong base"' failed.
 Assertion `!isArrayRoot()' failed.
 Assertion `isNumber()' failed.
+Assertion `isDereferencable()' failed.
