@@ -390,6 +390,7 @@ Assertion `!Cleanup.exprNeedsCleanups() && "Unaccounted cleanups in function"' f
 Assertion `!LocalDeclMap.count(VD) && "Decl already exists in LocalDeclMap!"' failed.
 Assertion `isa<To>(Val) && "cast<Ty>() argument of incompatible type!"' failed.
 Assertion `isa<To>(Val) && "cast<Ty>() argument of incompatible type!"' failed.
+Assertion `Val && "isa<> used on a null pointer"' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
 Assertion `ItemTypes.back() == toPrimType<T>()' failed.
