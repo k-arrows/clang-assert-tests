@@ -62,6 +62,7 @@ Assertion `(NoexceptExpr->isTypeDependent() || NoexceptExpr->getType()->getCanon
 Assertion `CurVal.getAlignMode() == AlignPackInfo::Native && "Empty pack stack can only be at Native alignment mode."' failed.
 Assertion `(ElemType->isRecordType() || ElemType->isVectorType() || ElemType->isOpenCLSpecificType() || ElemType->isMFloat8Type()) && "Unexpected type"' failed.
 Assertion `(FD == nullptr || getInitializedFieldInUnion() == nullptr || getInitializedFieldInUnion() == FD) && "Only one field of a union may be initialized at a time!"' failed.
+Assertion `0 && "dyn_cast on a non-existent value"' failed.
 Assertion `SL->isOrdinary()' failed.
 Assertion `Func && "No function?"' failed.
 Assertion `ResultKind == LookupResultKind::NotFound || ResultKind == LookupResultKind::NotFoundInCurrentInstantiation' failed.
@@ -126,7 +127,6 @@ Assertion `!empty()' failed.
 Assertion `(Cond.get()->containsErrors() || LHS.get()->containsErrors() || RHS.get()->containsErrors()) && "should only occur in error-recovery path."' failed.
 Assertion `(DestType->containsErrors() || SrcExpr.get()->containsErrors() || SrcExpr.get()->containsErrors()) && "should only occur in error-recovery path."' failed.
 Assertion `(T->hasSignedIntegerRepresentation() || T->isSignedFixedPointType()) && "Unexpected signed integer or fixed point type"' failed.
-Assertion `MaybeODRUseExprs.empty() && "Leftover expressions for odr-use checking"' failed.
 Assertion `IntTy->isComplexIntegerType()' failed.
 Assertion `D.getASTContext().getLangOpts().CPlusPlus' failed.
 Assertion `OldTInfo && "substituting function without type source info"' failed.
@@ -253,7 +253,6 @@ Assertion `MSInfo && "No member specialization information?"' failed.
 Assertion `(FD && FD->getInClassInitStyle() != ICIS_NoInit) && "must set init style when field is created"' failed.
 Assertion `!T1->isNullPtrType() && !T2->isNullPtrType() && "nullptr_t should be a null pointer constant"' failed.
 Assertion `isa<CXXForRangeStmt>(Loop) && "Expected canonical for or range-based for loops."' failed.
-Assertion `!FD->getType().isNull() && "Expected a valid FunctionDecl"' failed.
 Assertion `PK.Ptr != nullptr' failed.
 Assertion `!Found.empty() && "Instantiation found nothing?"' failed.
 Assertion `D >= 0 && "The depth cannot be negative"' failed.
@@ -264,7 +263,6 @@ Assertion `!Cleanup.exprNeedsCleanups() && "cleanups within StmtExpr not correct
 Assertion `Arg && "expected a default argument"' failed.
 Assertion `Chunk.Kind == DeclaratorChunk::Pointer' failed.
 Assertion `File != getSourceManager().getMainFileID() && "end of submodule in main source file"' failed.
-Assertion `MaxFunctionScopesIndex <= FSIndex && "FunctionScopeIndexToStopAt should be no greater than FSIndex into " "FunctionScopes."' failed.
 Assertion `StructuredList->getNumInits() == 1 && "A union should never have more than one initializer!"' failed.
 Assertion `Block == EntryConditionBlock' failed.
 Assertion `Arg < getNumArgs() && "Arg access out of range!"' failed.
@@ -359,8 +357,8 @@ Assertion `hasAggregateEvaluationKind(E->getType()) && "Invalid argument!"' fail
 Assertion `FromType->isRecordType()' failed.
 Assertion `FD->isDefaulted() && !FD->isDeleted() && !FD->doesThisDeclarationHaveABody()' failed.
 Assertion `getActiveBits() <= 64 && "Too many bits for uint64_t"' failed.
-Assertion `FirstCoroutineStmtLoc.isValid() && "no coroutine statement available"' failed.
 Assertion `!isTokenSpecial() && "Should consume special tokens with Consume*Token"' failed.
+Assertion `0 && "dyn_cast on a non-existent value"' failed.
 Assertion `(isUnevaluated() || getCharByteWidth() == 1) && "This function is used in places that assume strings use char"' failed.
 Assertion `DD && "queried property of class with no definition"' failed.
 Assertion `IsUnsigned == RHS.IsUnsigned && "Signedness mismatch!"' failed.
@@ -372,8 +370,6 @@ Assertion `isa<To>(Val) && "cast<Ty>() argument of incompatible type!"' failed.
 Assertion `CurSize <= TotalSize && "Union size mismatch!"' failed.
 Assertion `NextVal != ArgumentEnd && "Value for integer select modifier was" " larger than the number of options in the diagnostic string!"' failed.
 Assertion `Val && "isa<> used on a null pointer"' failed.
-Assertion `DD && "queried property of class with no definition"' failed.
-Assertion `!isNull() && "Cannot retrieve a NULL type pointer"' failed.
 Assertion `capture_size() == Class->capture_size() && "Wrong number of captures"' failed.
 Assertion `(i >= FTy->getNumParams() || FTy->getParamType(i) == Args[i]->getType()) && "Calling a function with a bad signature!"' failed.
 Assertion `llvm::isUInt<16>(Offset) && "bit-field offset does not fit in CGBitFieldInfo::Offset"' failed.
@@ -430,8 +426,6 @@ Assertion `Desc' failed.
 Assertion `B.isBlockPointer()' failed.
 Assertion `!isNull() && "Cannot retrieve a NULL type pointer"' failed.
 Assertion `Path != NewPath' failed.
-Assertion `Ptr.isLive()' failed.
 Assertion `Base % alignof(void *) == 0 && "wrong base"' failed.
-Assertion `!isArrayRoot()' failed.
 Assertion `isNumber()' failed.
 Assertion `isDereferencable()' failed.
