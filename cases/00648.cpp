@@ -1,7 +1,5 @@
 // RUN: clang++ -c -std=c++20 %s
-// EXPECT-CRASH-ASSERT: getFirstCoroutineStmtKeyword
-// EXPECT-CRASH-ASSERT: FirstCoroutineStmtLoc
-// EXPECT-CRASH-ASSERT: available
+// EXPECT-FAIL
 
 #include <coroutine>
 

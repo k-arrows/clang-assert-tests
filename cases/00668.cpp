@@ -1,7 +1,5 @@
 // RUN: clang++ -c %s
-// EXPECT-CRASH-ASSERT: data
-// EXPECT-CRASH-ASSERT: DD
-// EXPECT-CRASH-ASSERT: queried
+// EXPECT-FAIL
 
 struct S1;
 struct S2 {

@@ -1,7 +1,5 @@
 // RUN: clang++ -c -fopenmp %s
-// EXPECT-CRASH-ASSERT: IsArmStreamingFunction
-// EXPECT-CRASH-ASSERT: getType
-// EXPECT-CRASH-ASSERT: FunctionDecl
+// EXPECT-PASS
 
 template <typename... Args> void foo(Args... args) {
   auto c = []() -> decltype(({

@@ -93,7 +93,7 @@
 00093.cpp OK
 00094.cpp OK
 00095.cpp OK
-00096.cpp FAIL
+00096.cpp OK
 00097.cpp OK
 00098.cpp OK
 00099.cpp OK
@@ -201,7 +201,7 @@
 00201.cpp OK
 00202.cpp OK
 00203.cpp OK
-00204.cpp FAIL
+00204.cpp OK
 00205.cpp OK
 00206.cpp OK
 00207.cpp OK
@@ -440,7 +440,7 @@
 00440.cpp OK
 00441.cpp OK
 00442.cpp OK
-00443.cpp FAIL
+00443.cpp OK
 00444.cpp OK
 00445.cpp OK
 00446.cpp OK
@@ -461,7 +461,7 @@
 00461.cpp OK
 00462.cpp OK
 00463.cpp OK
-00464.cpp FAIL
+00464.cpp OK
 00465.cpp OK
 00466.cpp OK
 00467.cpp OK
@@ -591,7 +591,7 @@
 00591.cpp OK
 00592.cpp OK
 00593.cpp OK
-00594.cpp FAIL
+00594.cpp OK
 00595.cpp OK
 00596.cpp OK
 00597.cpp OK
@@ -645,10 +645,10 @@
 00645.cpp OK
 00646.cpp OK
 00647.cpp OK
-00648.cpp FAIL
+00648.cpp OK
 00649.cpp OK
 00650.cpp OK
-00651.cpp FAIL
+00651.cpp OK
 00652.cpp OK
 00653.cpp OK
 00654.cpp OK
@@ -665,8 +665,8 @@
 00665.cpp OK
 00666.cpp OK
 00667.cpp OK
-00668.cpp FAIL
-00669.cpp FAIL
+00668.cpp OK
+00669.cpp OK
 00670.cpp OK
 00671.cpp OK
 00672.cpp OK
@@ -689,8 +689,7 @@
 === Summary ===
 Clang version: clang version 24.0.0git (https://github.com/llvm/llvm-project.git acfebd048c65574ddd02af4afed3e0c5392ded19)
 Total: 687
-OK: 677
-FAIL: 9
+OK: 686
+FAIL: 0
 SKIP: 1
-Failed files: 00096.cpp, 00204.cpp, 00443.cpp, 00464.cpp, 00594.cpp, 00648.cpp, 00651.cpp, 00668.cpp, 00669.cpp
 Skipped files: 00212.cpp

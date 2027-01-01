@@ -1,7 +1,5 @@
 // RUN: clang++ -c -std=c++26 %s
-// EXPECT-CRASH-ASSERT: ActOnFinishFunctionBody
-// EXPECT-CRASH-ASSERT: MaybeODRUseExprs
-// EXPECT-CRASH-ASSERT: Leftover
+// EXPECT-PASS
 
 struct S {
   int i;

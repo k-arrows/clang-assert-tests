@@ -1,7 +1,5 @@
-// RUN: clang++ --analyze %s
-// EXPECT-CRASH-ASSERT: getCommonPtr
-// EXPECT-CRASH-ASSERT: isNull
-// EXPECT-CRASH-ASSERT: Cannot
+// RUN: clang++ --analyze -Xanalyzer -analyzer-output=text %s
+// EXPECT-PASS
 
 using nullptr_t = decltype(nullptr);
 

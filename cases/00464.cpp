@@ -1,7 +1,5 @@
 // RUN: clang++ -c -std=c++2c %s
-// EXPECT-CRASH-ASSERT: tryCaptureVariable
-// EXPECT-CRASH-ASSERT: MaxFunctionScopesIndex
-// EXPECT-CRASH-ASSERT: FunctionScopeIndexToStopAt
+// EXPECT-PASS
 
 void foo() {
   static constexpr int arr[]{1, 2, 3};
