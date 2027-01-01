@@ -1,6 +1,5 @@
 // RUN: clang++ -c -std=c++20 -fexperimental-new-constant-interpreter %s
-// EXPECT-CRASH-ASSERT: diagnoseUninitialized
-// EXPECT-CRASH-ASSERT: isLive
+// EXPECT-PASS
 
 struct B {
   virtual ~B() = default;

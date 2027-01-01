@@ -1,6 +1,5 @@
 // RUN: clang++ -c -x c -fexperimental-new-constant-interpreter %s
-// EXPECT-CRASH-ASSERT: deref
-// EXPECT-CRASH-ASSERT: isArrayRoot
+// EXPECT-PASS
 
 typedef __SIZE_TYPE__ size_t;
 extern void *memchr(const void *, int, size_t);
